@@ -19,14 +19,17 @@
       </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <a href="/#how">Как работает</a>
-        <a href="/#trust">Почему доверять</a>
-        <a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a>
+        <a href="/#trust">Надёжность</a>
+        <a href="https://github.com/darker0n/CheburChat/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener">Руководство пользователя</a>
         <a href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">GitHub</a>
       </nav>
       <a class="btn btn-primary" href="/install">
-        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
         Установить
       </a>
+      <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">
+        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
     </div>
   </header>
 
@@ -35,7 +38,7 @@
       <div class="container container--narrow">
         <img class="page-hero__logo" src="../assets/img/icon-128.png" alt="Чебурчат" width="88" height="88">
         <p class="eyebrow">
-          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
           Установка
         </p>
         <h1>Установите Чебурчат</h1>
@@ -95,6 +98,26 @@
         <p class="install-note">Обновление: когда выйдет новая версия, скачайте свежий ZIP, распакуйте поверх старой папки и нажмите «Обновить» на карточке расширения в <code>chrome://extensions</code>.</p>
       </div>
     </section>
+
+    <section class="section browsers">
+      <div class="container container--narrow section-head">
+        <p class="eyebrow">
+          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          Браузеры
+        </p>
+        <h2>Поддерживаемые браузеры</h2>
+        <p class="page-lead">Чебурчат работает в браузерах на движке Chromium — нужен Chrome 127 или новее (либо аналогичная версия другого браузера).</p>
+      </div>
+      <div class="container browsers__grid">
+        <div class="browser"><img src="../assets/img/browsers/chrome.png" alt="Google Chrome" width="56" height="56"><span>Chrome</span></div>
+        <div class="browser"><img src="../assets/img/browsers/edge.png" alt="Microsoft Edge" width="56" height="56"><span>Edge</span></div>
+        <div class="browser"><img src="../assets/img/browsers/brave.png" alt="Brave" width="56" height="56"><span>Brave</span></div>
+        <div class="browser"><img src="../assets/img/browsers/opera.png" alt="Opera" width="56" height="56"><span>Opera</span></div>
+        <div class="browser"><img src="../assets/img/browsers/vivaldi.png" alt="Vivaldi" width="56" height="56"><span>Vivaldi</span></div>
+        <div class="browser"><img src="../assets/img/browsers/yandex.png" alt="Яндекс Браузер" width="56" height="56"><span>Яндекс</span></div>
+      </div>
+      <p class="browsers__note">Firefox и Safari пока не поддерживаются — для них нужна отдельная сборка (в планах).</p>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -113,7 +136,8 @@
             <ul>
               <li><a href="/install">Установить</a></li>
               <li><a href="/#how">Как работает</a></li>
-              <li><a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener">Руководство пользователя</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat/blob/main/docs/TECHNICAL.md" target="_blank" rel="noopener">Техническая документация</a></li>
             </ul>
           </div>
           <div class="site-footer__col">

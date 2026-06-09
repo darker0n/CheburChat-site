@@ -53,4 +53,21 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
+
+  // 4) Мобильное меню — бургер
+  var navToggle = document.querySelector(".nav-toggle");
+  if (header && navToggle) {
+    var setNav = function (open) {
+      header.classList.toggle("nav-open", open);
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    navToggle.addEventListener("click", function () {
+      setNav(!header.classList.contains("nav-open"));
+    });
+    header.querySelectorAll(".site-nav a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        setNav(false);
+      });
+    });
+  }
 })();

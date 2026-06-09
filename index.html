@@ -6,7 +6,7 @@
   <title>Чебурчат — сквозное шифрование личных сообщений ВКонтакте</title>
   <meta name="description" content="Чебурчат — расширение Chrome, которое добавляет сквозное шифрование личной переписки во ВКонтакте. Ключи не покидают ваше устройство. 100% open source.">
   <meta property="og:title" content="Чебурчат — сквозное шифрование сообщений ВКонтакте">
-  <meta property="og:description" content="Переписку видите только вы и собеседник. Сервер ВК и СОРМ видят только шифротекст. 100% open source.">
+  <meta property="og:description" content="Переписку видите только вы и собеседник. Серверы ВКонтакте видят только зашифрованный текст. 100% open source.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="./assets/img/icon-128.png">
   <link rel="stylesheet" href="./assets/css/tokens.css">
@@ -22,14 +22,17 @@
       </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <a href="#how">Как работает</a>
-        <a href="#trust">Почему доверять</a>
-        <a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a>
+        <a href="#trust">Надёжность</a>
+        <a href="https://github.com/darker0n/CheburChat/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener">Руководство пользователя</a>
         <a href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">GitHub</a>
       </nav>
       <a class="btn btn-primary" href="/install">
-        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
         Установить
       </a>
+      <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">
+        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
     </div>
   </header>
 
@@ -43,10 +46,10 @@
           Приватность по умолчанию
         </p>
         <h1>Сквозное шифрование <span class="hl">личных сообщений</span> ВКонтакте</h1>
-        <p class="hero__sub">Переписку видите только вы и собеседник. Ключи шифрования не покидают ваше устройство — сервер ВК и СОРМ видят только шифротекст.</p>
+        <p class="hero__sub">Переписку видите только вы и собеседник. Ключи шифрования не покидают ваше устройство, а серверы ВКонтакте видят только зашифрованный текст.</p>
         <div class="hero__cta">
           <a class="btn btn-primary btn-lg" href="/install">
-            <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+            <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
             Установить расширение
           </a>
           <a class="btn btn-secondary btn-lg" href="#how">Как это работает</a>
@@ -97,9 +100,11 @@
         </div>
       </div>
 
-      <div class="container container--narrow sorm__tap reveal">
-        <span class="sorm__tap-ic"><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="1"/><path d="M5 12a7 7 0 0 1 14 0"/></svg></span>
-        <p><strong>ФСБ · МВД · СОРМ</strong> — доступ к содержимому переписки на стороне сервера. Без шифрования это просто открытый текст.</p>
+      <div class="container container--narrow sorm__more reveal">
+        <h3 class="sorm__sub">А что будет после белых списков?</h3>
+        <p>После введения ограничений последних лет многие поставили VPN, чтобы пользоваться Telegram, WhatsApp и другими заблокированными сервисами. Но в России вводят <strong>«белые списки»</strong> — и тогда VPN уже не спасёт: при отключениях интернета работают <strong>только</strong> сайты из утверждённого перечня (то, что в шутку зовут «<a href="https://neolurk.org/wiki/Чебурнет" target="_blank" rel="noopener">Чебурнетом</a>»), а до всего остального — включая VPN-серверы — просто не достучаться.</p>
+        <p>ВКонтакте, Max, Mail.ru, «Яндекс» остаются доступны именно потому, что прозрачны для государства — переписка в них идёт в открытом виде. Защищённого не остаётся ничего.</p>
+        <p class="sorm__links">Подробнее про белые списки: <a href="https://ru.wikipedia.org/wiki/%C2%AB%D0%91%D0%B5%D0%BB%D1%8B%D0%B5_%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%C2%BB_%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8" target="_blank" rel="noopener">Википедия</a> · <a href="https://meduza.io/feature/2025/09/18/vse-uzhe-vhodit-v-rutinu-utrom-i-vecherom-krome-cheburneta-nichego-net" target="_blank" rel="noopener">Meduza</a></p>
       </div>
     </section>
 
@@ -122,9 +127,9 @@
           </span>
           <div class="shot">
             <span class="shot__bar"><i></i><i></i><i></i><b>vk.com</b></span>
-            <img src="./assets/img/screenshots/chat-ciphertext-before.png" alt="Сообщение выглядит как нечитаемый шифротекст в чате ВКонтакте" loading="lazy">
+            <img src="./assets/img/screenshots/chat-ciphertext-before.png" alt="Сообщение выглядит как нечитаемый зашифрованный текст в чате ВКонтакте" loading="lazy">
           </div>
-          <figcaption class="compare__note">Нечитаемый шифротекст <code>CHEBURCHAT:v1:msg:…</code></figcaption>
+          <figcaption class="compare__note">Нечитаемый зашифрованный текст <code>CHEBURCHAT:v1:msg:…</code></figcaption>
         </figure>
 
         <div class="compare__mid" aria-hidden="true">
@@ -152,7 +157,7 @@
     <section class="section section--alt how" id="how">
       <div class="container container--narrow section-head reveal">
         <p class="eyebrow">
-          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
           Как это работает
         </p>
         <h2>Три шага — и переписка под защитой</h2>
@@ -224,52 +229,6 @@
       </div>
     </section>
 
-    <!-- 6 · ЧЕСТНО О БЕЗОПАСНОСТИ -->
-    <section class="section section--alt honest" id="security">
-      <div class="container container--narrow section-head reveal">
-        <p class="eyebrow">
-          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
-          Честно о безопасности
-        </p>
-        <h2>От чего защищает, а от чего — нет</h2>
-        <p class="section-lead">Без преувеличений. Чебурчат закрывает переписку от сервера и слежки в сети — но это не полная защита устройства.</p>
-      </div>
-      <div class="container honest__cols reveal">
-        <div class="honest__col honest__col--yes">
-          <h3><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Защищает</h3>
-          <ul>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Сервер ВКонтакте видит только шифротекст</li>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Сеть, провайдер и СОРМ перехватывают только шифротекст</li>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Никто на стороне сервера не прочитает содержимое переписки</li>
-          </ul>
-        </div>
-        <div class="honest__col honest__col--no">
-          <h3><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Не защищает</h3>
-          <ul>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg> Взломанное или заражённое вирусом устройство</li>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg> Метаданные: кто, кому и когда писал — это по-прежнему видит ВК</li>
-            <li><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg> Скриншоты, буфер обмена и доступ к разблокированному устройству</li>
-          </ul>
-        </div>
-      </div>
-      <p class="honest__note reveal">Расшифрованный текст показывается прямо в интерфейсе ВКонтакте на вашем устройстве. Поэтому мы защищаем переписку от сервера и слежки в сети — но не от вредоносных программ на самом устройстве.</p>
-    </section>
-
-    <!-- 7 · ЧЕБУРНЕТ -->
-    <section class="section cheburnet">
-      <div class="container cheburnet__panel reveal">
-        <img class="cheburnet__art" src="./assets/img/icon-128.png" alt="Чебурчат" loading="lazy">
-        <div class="cheburnet__body">
-          <p class="eyebrow">
-            <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-            Почему «Чебурчат»
-          </p>
-          <h2>Приватность даже в «Чебурнете»</h2>
-          <p>«<a href="https://neolurk.org/wiki/Чебурнет" target="_blank" rel="noopener">Чебурнет</a>» — ироничное название для изолированного, отгороженного от мира рунета. Чем плотнее блокировки и белые списки, тем важнее, чтобы личное оставалось личным. Чебурчат возвращает приватную переписку даже в таком интернете — поверх сервисов, которые остаются доступны.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- 8 · FAQ -->
     <section class="section section--alt faq" id="faq">
       <div class="container container--narrow section-head reveal">
@@ -282,7 +241,11 @@
       <div class="container container--narrow faq__list reveal">
         <details class="faq__item">
           <summary>Видит ли ВКонтакте мои сообщения?<span class="faq__chev"><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
-          <div class="faq__a"><p>Нет — на серверы ВК уходит только шифротекст. Честно отметим нюанс: расшифровка происходит в интерфейсе ВК прямо на вашем устройстве, поэтому защита работает против сервера и слежки в сети, но не против вредоносных программ на самом устройстве.</p></div>
+          <div class="faq__a"><p>Нет — на серверы ВК уходит только зашифрованный текст. Честно отметим нюанс: расшифровка происходит в интерфейсе ВК прямо на вашем устройстве, поэтому защита работает против сервера и слежки в сети, но не против вредоносных программ на самом устройстве.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Это законно?<span class="faq__chev"><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+          <div class="faq__a"><p>Да. Более того — это даже легальнее, чем VPN. VPN нужен, чтобы обходить блокировки, а Чебурчат не обходит ничего: вы пользуетесь обычным, разрешённым ВКонтакте и просто шифруете свою переписку. Само по себе шифрование законом не запрещено, а право на тайну переписки прямо закреплено в Конституции (статья 23).</p></div>
         </details>
         <details class="faq__item">
           <summary>Это бесплатно?<span class="faq__chev"><svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
@@ -315,7 +278,7 @@
         <p>Установите Чебурчат и общайтесь во ВКонтакте так, чтобы вас читали только те, кому вы написали.</p>
         <div class="cta-final__actions">
           <a class="btn btn-on-green btn-lg" href="/install">
-            <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+            <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
             Установить расширение
           </a>
           <a class="btn btn-ghost-green btn-lg" href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">
@@ -343,7 +306,8 @@
             <ul>
               <li><a href="/install">Установить</a></li>
               <li><a href="#how">Как работает</a></li>
-              <li><a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat/blob/main/docs/USER_GUIDE.md" target="_blank" rel="noopener">Руководство пользователя</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat/blob/main/docs/TECHNICAL.md" target="_blank" rel="noopener">Техническая документация</a></li>
             </ul>
           </div>
           <div class="site-footer__col">
