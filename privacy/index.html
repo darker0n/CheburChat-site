@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Чебурчат</title>
+  <meta name="description" content="Политика конфиденциальности Чебурчата. Коротко: расширение не собирает ваши данные, всё работает локально в браузере.">
+  <link rel="icon" type="image/png" href="../assets/img/icon-128.png">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/" aria-label="Чебурчат — на главную">
+        <img class="brand__mark" src="../assets/img/icon-128.png" alt="" width="32" height="32">
+        <span class="brand__name">Чебур<span>чат</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="/#how">Как работает</a>
+        <a href="/#trust">Почему доверять</a>
+        <a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a>
+        <a href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <a class="btn btn-primary" href="/install">
+        <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+        Установить
+      </a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="page-hero">
+      <div class="container container--narrow">
+        <p class="eyebrow">
+          <svg data-lucide viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          Конфиденциальность
+        </p>
+        <h1>Политика конфиденциальности</h1>
+        <p class="page-lead">Коротко: Чебурчат не собирает ваши данные. Всё работает локально в вашем браузере.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow legal">
+        <p class="legal__updated">Обновлено: июнь 2026</p>
+
+        <h2>Что мы собираем</h2>
+        <p>Ничего. У Чебурчата нет серверов, аккаунтов, регистрации и аналитики. Расширение не отправляет ваши сообщения, ключи или метаданные ни разработчикам, ни третьим лицам.</p>
+
+        <h2>Где хранятся ваши данные</h2>
+        <p>Ключи шифрования, записи контактов и настройки хранятся локально в вашем браузере (<code>chrome.storage.local</code>) и не покидают устройство. Зашифрованные сообщения передаются через ВКонтакте как обычный текст сообщения, но в зашифрованном виде — расшифровать их может только получатель.</p>
+
+        <h2>Ваш приватный ключ</h2>
+        <p>Приватный ключ хранится локально на вашем устройстве. В текущей бете он не защищён отдельным паролем — граница доверия проходит по вашему устройству. Сделайте резервную копию ключа и храните её в надёжном месте: если вы её потеряете, доступ к зашифрованной переписке восстановить будет нельзя.</p>
+
+        <h2>Разрешения расширения</h2>
+        <ul>
+          <li><strong>Доступ к сайтам ВКонтакте</strong> (<code>vk.com</code>, <code>vk.ru</code>) — чтобы встроить шифрование прямо в интерфейс чата.</li>
+          <li><strong>Локальное хранилище</strong> (<code>storage</code>) — чтобы хранить ваши ключи и настройки на устройстве.</li>
+        </ul>
+        <p>Других разрешений расширение не запрашивает.</p>
+
+        <h2>Сторонние сервисы</h2>
+        <p>Чебурчат работает поверх ВКонтакте. На саму переписку и метаданные (кто, кому и когда писал) распространяется политика ВКонтакте — это вне контроля расширения. Чебурчат не добавляет собственных трекеров и не подключает сторонние сервисы аналитики.</p>
+
+        <h2>Открытый код</h2>
+        <p>Код Чебурчата открыт под лицензией MIT. Всё, что описано здесь, можно проверить в исходниках на <a href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">GitHub</a>.</p>
+
+        <h2>Изменения</h2>
+        <p>Существенные изменения этой политики будут отражены на этой странице и в репозитории.</p>
+
+        <h2>Контакты</h2>
+        <p>Вопросы по конфиденциальности — через <a href="https://github.com/darker0n/CheburChat/issues" target="_blank" rel="noopener">issues в GitHub-репозитории</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="/" aria-label="Чебурчат — на главную">
+            <img class="brand__mark" src="../assets/img/icon-128.png" alt="" width="32" height="32">
+            <span class="brand__name">Чебур<span>чат</span></span>
+          </a>
+          <p class="site-footer__tag">Сквозное шифрование личной переписки во ВКонтакте. Ключи остаются на вашем устройстве.</p>
+        </div>
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <h4>Продукт</h4>
+            <ul>
+              <li><a href="/install">Установить</a></li>
+              <li><a href="/#how">Как работает</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat#readme" target="_blank" rel="noopener">Документация</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4>Открытый код</h4>
+            <ul>
+              <li><a href="https://github.com/darker0n/CheburChat" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://github.com/darker0n/CheburChat/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия MIT</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4>Сообщество</h4>
+            <ul>
+              <li><span class="site-footer__muted">Telegram — скоро</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 Чебурчат · Открытый код, лицензия MIT</span>
+        <a href="/privacy">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
