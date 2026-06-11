@@ -54,7 +54,21 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  // 4) Мобильное меню — бургер
+  // 4) Карусель скриншотов — стрелки прокручивают трек
+  var track = document.querySelector(".carousel__track");
+  if (track) {
+    var scrollByStep = function (dir) {
+      var img = track.querySelector("img");
+      var step = img ? img.clientWidth + 20 : track.clientWidth * 0.7;
+      track.scrollBy({ left: dir * step, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    var prev = document.querySelector(".carousel__btn--prev");
+    var next = document.querySelector(".carousel__btn--next");
+    if (prev) prev.addEventListener("click", function () { scrollByStep(-1); });
+    if (next) next.addEventListener("click", function () { scrollByStep(1); });
+  }
+
+  // 5) Мобильное меню — бургер
   var navToggle = document.querySelector(".nav-toggle");
   if (header && navToggle) {
     var setNav = function (open) {
